@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "description": "Limiares para análise Doppler",
+  "thresholds": {
+    "ua_pi": {
+      "p95": 1.2,
+      "description": "Índice de pulsatilidade da artéria umbilical"
+    },
+    "mca_pi": {
+      "p5": 1.1,
+      "description": "Índice de pulsatilidade da artéria cerebral média"
+    },
+    "cpr": {
+      "p5": 1.08,
+      "description": "Índice cérebro-placentário"
+    },
+    "dv_pi": {
+      "p95": 0.95,
+      "description": "Índice de pulsatilidade do ducto venoso"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "name": "Neutral",
+  "description": "Classificação neutra sem sistema de estadiamento",
+  "reference": "N/A",
+  "categories": {
+    "growth": {
+      "pig_severe": {
+        "criteria": "percentile < 3",
+        "description": "PIG severo (<p3)"
+      },
+      "pig": {
+        "criteria": "percentile >= 3 AND percentile < 10",
+        "description": "PIG (p3-p10)"
+      },
+      "aig": {
+        "criteria": "percentile >= 10 AND percentile <= 90",
+        "description": "AIG (p10-p90)"
+      },
+      "gig": {
+        "criteria": "percentile > 90 AND percentile <= 97",
+        "description": "GIG (p90-p97)"
+      },
+      "gig_severe": {
+        "criteria": "percentile > 97",
+        "description": "GIG severo (>p97)"
+      }
+    },
+    "doppler": {
+      "findings": [
+        "ua_pi_elevated",
+        "ua_edv_absent",
+        "ua_edv_reversed",
+        "mca_pi_low",
+        "cpr_abnormal",
+        "dv_pi_elevated",
+        "dv_a_wave_abnormal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Calculadora LAIS",
+    "slug": "calculadora-lais-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "calculadora-lais",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0066CC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.ufrn.lais.calculadora"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0066CC"
+      },
+      "package": "br.ufrn.lais.calculadora"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "disclaimer": "Este aplicativo é uma ferramenta de apoio educacional e NÃO substitui a avaliação médica profissional. Os resultados devem ser sempre validados por um profissional de saúde qualificado."
+    }
+  }
+}

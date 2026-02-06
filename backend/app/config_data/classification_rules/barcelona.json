@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "name": "Barcelona/Gratacós",
+  "description": "Sistema de classificação Barcelona para restrição de crescimento fetal",
+  "reference": "Figueras F, Gratacós E. Update on the diagnosis and classification of fetal growth restriction and proposal of a stage-based management protocol. Fetal Diagn Ther. 2014;36(2):86-98.",
+  "stages": {
+    "I": {
+      "name": "Estágio I",
+      "severity": "leve",
+      "criteria": [
+        "ua_pi > p95"
+      ],
+      "description": "IP da artéria umbilical elevado isolado",
+      "recommendations": [
+        "Monitorização semanal",
+        "Reavaliação do crescimento em 2 semanas"
+      ]
+    },
+    "II": {
+      "name": "Estágio II",
+      "severity": "moderado",
+      "criteria": [
+        "ua_pi > p95",
+        "ua_edv_absent OR dv_pi > p95"
+      ],
+      "description": "IP AU elevado com diástole zero ou IP DV elevado",
+      "recommendations": [
+        "Monitorização frequente (2-3x/semana)",
+        "Corticoterapia se <34 semanas",
+        "Reavaliação em 3-4 dias"
+      ]
+    },
+    "III": {
+      "name": "Estágio III",
+      "severity": "grave",
+      "criteria": [
+        "ua_edv_reversed OR dv_a_wave_absent"
+      ],
+      "description": "Diástole reversa na AU ou onda-A ausente no DV",
+      "recommendations": [
+        "Internação hospitalar",
+        "Monitorização intensiva",
+        "Corticoterapia se <34 semanas",
+        "Considerar parto se ≥32-34 semanas"
+      ]
+    },
+    "IV": {
+      "name": "Estágio IV",
+      "severity": "crítico",
+      "criteria": [
+        "ctg_abnormal"
+      ],
+      "description": "CTG anormal - situação de emergência",
+      "recommendations": [
+        "Avaliação imediata",
+        "Considerar parto de emergência",
+        "Corticoterapia se <34 semanas (se tempo)"
+      ]
+    }
+  }
+}
